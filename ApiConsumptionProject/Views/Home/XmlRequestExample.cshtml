@@ -1,0 +1,24 @@
+﻿@using CORS_Example
+
+@{
+    ViewData["Title"] = "XML http request example";
+}
+
+<h1 class="text-center">XML http request example</h1>
+
+<button id="btn">Update</button>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th scoped="col">Date</th>
+            <th scoped="col">Temp</th>
+            <th scoped="col">Summary</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+        @* Where the data is going to be displayed *@
+    </tbody>
+</table>
+
+<script src="~/js/apiXmlHttpRequest.js" />

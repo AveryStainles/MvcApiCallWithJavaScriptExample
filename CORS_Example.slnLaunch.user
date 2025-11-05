@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Start",
+    "Projects": [
+      {
+        "Path": "CORS_Example\\CORS_Example.csproj",
+        "Action": "Start",
+        "DebugTarget": "IIS Express"
+      },
+      {
+        "Path": "ApiConsumptionProject\\ApiConsumptionProject.csproj",
+        "Action": "Start",
+        "DebugTarget": "IIS Express"
+      }
+    ]
+  }
+]
